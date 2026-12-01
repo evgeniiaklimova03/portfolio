@@ -1,0 +1,8 @@
+.contacts { padding: 100px 0 120px; border-top: 1px solid var(--border); scroll-margin-top: 68px; }
+.contacts .section-title { margin-bottom: 24px; }
+.contacts__text { color: var(--text-secondary); font-size: 18px; line-height: 1.6; max-width: 560px; margin-bottom: 40px; }
+.contacts__links { display: flex; flex-direction: column; gap: 16px; }
+.contacts__links .btn { justify-content: center; padding: 20px 32px; font-size: 15px; }
+.contacts__links .btn { color: #fff; min-height: 56px; }
+.contacts__links .btn:hover { background: #F56565; }
+@media (min-width: 768px) { .contacts__links { flex-direction: row; } }
